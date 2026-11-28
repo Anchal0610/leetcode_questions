@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Anchal0610/leetcode_questions/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Anchal0610/leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Anchal0610/leetcode_questions/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/Anchal0610/leetcode_questions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Anchal0610/leetcode_questions/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Anchal0610/leetcode_questions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Anchal0610/leetcode_questions/tree/master/0056-merge-intervals) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Anchal0610/leetcode_questions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Anchal0610/leetcode_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Anchal0610/leetcode_questions/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/Anchal0610/leetcode_questions/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Anchal0610/leetcode_questions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Anchal0610/leetcode_questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/Anchal0610/leetcode_questions/tree/master/0138-copy-list-with-random-pointer) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Anchal0610/leetcode_questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Anchal0610/leetcode_questions/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Anchal0610/leetcode_questions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Anchal0610/leetcode_questions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Anchal0610/leetcode_questions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Anchal0610/leetcode_questions/tree/master/0148-sort-list) |
@@ -332,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Anchal0610/leetcode_questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Anchal0610/leetcode_questions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Anchal0610/leetcode_questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Anchal0610/leetcode_questions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Anchal0610/leetcode_questions/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Anchal0610/leetcode_questions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Anchal0610/leetcode_questions/tree/master/0079-word-search) |
