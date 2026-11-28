@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Anchal0610/leetcode_questions/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Anchal0610/leetcode_questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Anchal0610/leetcode_questions/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Anchal0610/leetcode_questions/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Anchal0610/leetcode_questions/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/Anchal0610/leetcode_questions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Anchal0610/leetcode_questions/tree/master/0435-non-overlapping-intervals) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Anchal0610/leetcode_questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anchal0610/leetcode_questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/Anchal0610/leetcode_questions/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Anchal0610/leetcode_questions/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Anchal0610/leetcode_questions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Anchal0610/leetcode_questions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Anchal0610/leetcode_questions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
