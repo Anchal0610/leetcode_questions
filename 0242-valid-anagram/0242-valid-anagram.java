@@ -1,21 +1,22 @@
 class Solution {
-    static final int CHAR = 256;
+
     public boolean isAnagram(String s, String t) {
         if(s.length() != t.length()){
             return false;
         }
-        int []count = new int[CHAR];
-        for(int i=0 ; i<s.length() ; i++){
-            count[s.charAt(i)]++;
-            count[t.charAt(i)]--;
+        HashMap<Character, Integer> map = new HashMap<>();
+        for(int i=0 ; i<s.length(); i++){
+            map.put(s.charAt(i), map.getOrDefault(s.charAt(i), 0)+1);
+        }
+        for(int i=0 ; i<t.length(); i++){
+            map.put(t.charAt(i) , map.getOrDefault(t.charAt(i) , 0)-1);
         }
 
-        for(int i=0 ; i<CHAR ; i++){
-            if(count[i] != 0){
+        for(Map.Entry<Character , Integer> entry : map.entrySet()){
+            if(entry.getValue() != 0){
                 return false;
             }
         }
-    return true;
-
+        return true;
     }
 }
